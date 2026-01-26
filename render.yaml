@@ -1,0 +1,19 @@
+services:
+  - type: pserv
+    name: paradedb
+    env: image
+    image:
+      url: paradedb/paradedb:latest
+    plan: standard
+    autoDeploy: false
+    disk:
+      name: paradedb-data
+      mountPath: /var/lib/postgresql
+      sizeGB: 10
+    envVars:
+      - key: POSTGRES_USER
+        value: parade_admin
+      - key: POSTGRES_PASSWORD
+        generateValue: true
+      - key: POSTGRES_DB
+        value: paradedb
