@@ -2,7 +2,7 @@
 
 This repo can be used to deploy ParadeDB on Render.
 
-* It uses the [official ParadeDB Docker image]().
+* It uses the [official ParadeDB Docker image](https://docs.paradedb.com/deploy/self-hosted/docker).
 
 * [Render Disks](https://render.com/docs/disks) provide fast, persistent SSD storage for your database.
 
