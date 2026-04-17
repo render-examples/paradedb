@@ -1,11 +1,10 @@
 services:
   - type: pserv
     name: paradedb
-    env: image
+    runtime: image
     image:
       url: paradedb/paradedb:latest
     plan: standard
-    autoDeploy: false
     disk:
       name: paradedb-data
       mountPath: /var/lib/postgresql
