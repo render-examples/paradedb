@@ -1,23 +1,12 @@
 # Deploy ParadeDB on Render
 
-This repo can be used to deploy ParadeDB on Render.
+> [!NOTE]
+> **To get started with ParadeDB on Render, see the [documentation](https://render.com/docs/deploy-paradedb).**
 
-* It uses the [official ParadeDB Docker image](https://docs.paradedb.com/deploy/self-hosted/docker).
+This repo provides a YAML Blueprint file for deploying ParadeDB on Render. It deploys the latest PostgreSQL 18 version of the official [ParadeDB Docker image](https://hub.docker.com/layers/paradedb/paradedb/latest-pg18/) as a private service with an attached persistent disk.
 
-* [Render Disks](https://render.com/docs/disks) provide fast, persistent SSD storage for your database.
+- Deploy this Blueprint with all default values by clicking the button below:
 
-* ParadeDB runs in your [private network](https://render.com/docs/private-services) and isn't exposed to the public Internet.
+  [![Deploy to Render](http://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/render-examples/paradedb)
 
-## Deployment
-
-### One Click
-
-Use the button below to deploy ParadeDB on Render.
-
-[![Deploy to Render](http://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/render-examples/paradedb)
-
-### Manual
-
-See the guide at https://render.com/docs/deploy-paradedb.
-
-If you need help, chat with us at https://render.com/chat.
+- You can also fork this repository to customize the Blueprint to your needs.

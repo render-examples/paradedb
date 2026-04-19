@@ -2,8 +2,9 @@ services:
   - type: pserv
     name: paradedb
     runtime: image
+    region: oregon
     image:
-      url: paradedb/paradedb:latest
+      url: paradedb/paradedb:latest-pg18
     plan: standard
     disk:
       name: paradedb-data
