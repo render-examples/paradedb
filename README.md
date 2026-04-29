@@ -9,4 +9,4 @@ This repo provides a YAML Blueprint file for deploying ParadeDB on Render. It de
 
   [![Deploy to Render](http://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/render-examples/paradedb)
 
-- You can also fork this repository to customize the Blueprint to your needs.
+- You can also copy this template by clicking **Use this template** to customize the Blueprint to your needs.
